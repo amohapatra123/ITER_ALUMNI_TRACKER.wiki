@@ -1,10 +1,9 @@
-<html>
+`<html>
 <head>
-<title></title>
 <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 </head>
 <body>
- <footer class="w3-content w3-padding-100 w3-text-grey w3-large w3-center ">
+<footer class="w3-content w3-padding-100 w3-text-grey w3-large w3-center ">
                 <a href="https://www.facebook.com/SikshaOAnusandhanSOA/ " target="_blank " class="w3-hover-text-green "><i class="w3-center fa fa-facebook-official w3-hover-opacity w3-xlarge "></i></a>
                 <a href="https://www.instagram.com/soa_sikshaoanusandhan/?hl=en " target="_blank " class="w3-hover-text-green "><i class="fa fa-instagram w3-hover-opacity w3-xlarge w3-&ensp "></i></a>
                 <!-- <i class="fa fa-snapchat w3-hover-opacity "></i>
@@ -20,4 +19,4 @@
                 <!-- END FOOTER -->
             </footer>
 </body>
-</html>
+</html>`
